@@ -1,0 +1,11 @@
+class Solution:
+    def convertToWave(self, arr, n):
+        """
+        Modify the array arr[] of size n into a wave-like array in-place.
+        """
+        # Step 1: Sort array to get lexicographically smallest wave
+        arr.sort()
+        
+        # Step 2: Swap adjacent elements to form the wave
+        for i in range(0, n - 1, 2):
+            arr[i], arr[i + 1] = arr[i + 1], arr[i]
